@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(
+        ellipse at 50% 15%,
+        #25103b,
+        #09040f 48%,
+        #020105
+    );
+    color: #f8efff;
+    font-family: "Press Start 2P", monospace;
+    display: flex;
+    justify-content: center;
+    padding: 24px;
+}
+
+/* игра 4:3, поэтому ширина ограничена, чтобы арена помещалась на экран */
+.game {
+    width: min(100%, 780px);
+    text-align: center;
+}
+
+header {
+    margin: 4px 0 18px;
+}
+
+.eyebrow {
+    font-size: 9px;
+    color: #ad62ff;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+h1 {
+    font-size: clamp(17px, 3vw, 28px);
+    margin: 0;
+    text-shadow: 0 0 16px #b000ff;
+}
+
+h1 span {
+    color: #f3c7ff;
+}
+
+.arena-wrap {
+    position: relative;
+    border: 3px solid #eee5f5;
+    background: #030106;
+    box-shadow: 0 0 22px #8000b8,
+        inset 0 0 25px #35004e;
+}
+
+.arena-wrap canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    touch-action: none;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: #05010bef;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.overlay h2 {
+    font-size: clamp(13px, 2.5vw, 21px);
+    color: #f1baff;
+    text-shadow: 0 0 14px #a000ff;
+}
+
+.overlay p {
+    font-size: 9px;
+    line-height: 2.2;
+    max-width: 620px;
+}
+
+.overlay button,
+.controls button {
+    font-family: inherit;
+    cursor: pointer;
+    background: #09030e;
+    color: #f5d9ff;
+    border: 2px solid #b64cff;
+    padding: 14px 12px;
+    box-shadow: 0 0 10px #7900b8;
+}
+
+.overlay button:hover,
+.controls button:hover {
+    background: #f4dfff;
+    color: #190023;
+}
+
+.overlay button:focus-visible,
+.controls button:focus-visible {
+    outline: 2px dashed #f4dfff;
+    outline-offset: 3px;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.controls button {
+    font-size: 9px;
+    padding: 10px 14px;
+}
+
+.help {
+    font-size: 8px;
+    color: #887b92;
+    line-height: 2;
+}
+
+@media (max-width: 620px) {
+    body {
+        padding: 10px;
+    }
+
+    .overlay p {
+        font-size: 7px;
+        line-height: 2;
+    }
+
+    .help {
+        font-size: 6px;
+    }
+}

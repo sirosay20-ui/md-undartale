@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UZI BOSS FIGHT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="game">
+
+<header>
+    <div class="eyebrow">MURDER DRONES × UNDERTALE</div>
+    <h1>UZI <span>BOSS FIGHT</span></h1>
+</header>
+
+<!-- Всё, что видно в бою (HP, фазы, меню), рисуется на canvas 640×480 внутри main.js -->
+<section class="arena-wrap">
+    <canvas id="game" width="640" height="480" aria-label="Арена боя с Uzi"></canvas>
+
+    <div class="overlay" id="overlay">
+        <h2 id="overlay-title">UZI IS WATCHING YOU</h2>
+        <p id="overlay-text">
+            Уклоняйся от атак и переживи четыре фазы.
+            Синие кости не задевают, пока стоишь на месте, оранжевые не задевают, пока двигаешься.
+            Победи Uzi или поговори с ней и пощади.
+        </p>
+        <button id="start" autofocus>НАЧАТЬ БОЙ</button>
+    </div>
+</section>
+
+<section class="controls">
+    <div class="help">
+        WASD / СТРЕЛКИ — ДВИЖЕНИЕ |
+        Z / ENTER — ВЫБОР |
+        X — НАЗАД |
+        SHIFT — МЕДЛЕННЕЕ |
+        M — ЗВУК
+    </div>
+    <button id="mute" type="button">SOUND: ON</button>
+</section>
+
+</main>
+
+<script src="main.js" defer></script>
+</body>
+</html>
